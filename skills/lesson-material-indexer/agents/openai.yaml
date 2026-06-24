@@ -1,0 +1,7 @@
+interface:
+  display_name: "수업자료 색인 정리"
+  short_description: "기존 수업자료 폴더를 단원·성취기준 후보·활동유형·중복 의심 기준으로 색인화"
+  default_prompt: "Use $lesson-material-indexer to index existing lesson materials in raw/ without modifying originals, matching achievement-standard candidates from data/성취기준.csv and producing 자료색인.csv, 중복의심.md, and 다음정리작업.md."
+
+policy:
+  allow_implicit_invocation: true
